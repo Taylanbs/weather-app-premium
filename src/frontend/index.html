@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Clima Premium</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+
+  <!-- FUNDO -->
+  <div class="background">
+    <div class="sun"></div>
+    <div class="moon"></div>
+    <div class="stars"></div>
+    <div class="rain"></div>
+  </div>
+
+  <!-- CARD PRINCIPAL -->
+  <div class="card">
+
+    <div class="search">
+      <input id="cityInput" placeholder="Digite cidades (ex: Salvador, SP, RJ)" />
+      <button onclick="buscarClima()">Buscar</button>
+    </div>
+
+    <div id="resultado"></div>
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

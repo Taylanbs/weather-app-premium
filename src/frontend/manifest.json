@@ -1,0 +1,8 @@
+{
+  "name": "Clima Premium",
+  "short_name": "Clima",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#4bb8a9"
+}

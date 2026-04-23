@@ -1,0 +1,135 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+  overflow: hidden;
+}
+
+/* CENTRALIZA */
+.app {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* FUNDO */
+.background {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(180deg, #6ec6ca, #4bb8a9);
+  transition: 1s;
+}
+
+/* SOL */
+.sun {
+  position: absolute;
+  width: 120px;
+  height: 120px;
+  background: radial-gradient(circle, #ffd54f, #ff9800);
+  border-radius: 50%;
+  top: 20%;
+  left: 30%;
+  animation: float 6s infinite;
+}
+
+@keyframes float {
+  50% { transform: translateY(-10px); }
+}
+
+/* LUA */
+.moon {
+  display: none;
+  position: absolute;
+  width: 100px;
+  height: 100px;
+  background: radial-gradient(circle, #fff, #ccc);
+  border-radius: 50%;
+  top: 20%;
+  left: 60%;
+}
+
+/* ESTRELAS */
+.stars {
+  display: none;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background-image: radial-gradient(white 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* CHUVA */
+.rain {
+  display: none;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+}
+
+.drop {
+  position: absolute;
+  width: 2px;
+  height: 15px;
+  background: white;
+  animation: fall linear infinite;
+}
+
+@keyframes fall {
+  to { transform: translateY(100vh); }
+}
+
+/* CARD */
+.card {
+  width: 320px;
+  padding: 25px;
+  border-radius: 30px;
+  backdrop-filter: blur(20px);
+  background: rgba(255,255,255,0.2);
+  text-align: center;
+}
+
+/* INPUT */
+.search {
+  display: flex;
+  background: rgba(255,255,255,0.8);
+  border-radius: 30px;
+  padding: 5px;
+}
+
+input {
+  flex: 1;
+  border: none;
+  padding: 10px;
+  outline: none;
+}
+
+button {
+  background: #4bb8a9;
+  border: none;
+  color: white;
+  padding: 10px;
+  border-radius: 20px;
+}
+
+/* MULTI CARDS */
+.multi-cards {
+  margin-top: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.mini-card {
+  background: rgba(255,255,255,0.2);
+  padding: 15px;
+  border-radius: 20px;
+}
+
+.temp {
+  font-size: 30px;
+}
+
+.city {
+  font-weight: bold;
+}
